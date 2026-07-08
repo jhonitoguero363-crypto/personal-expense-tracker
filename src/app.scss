@@ -1,0 +1,13 @@
+@import 'taro-ui-vue3/dist/style/index.scss';
+
+page {
+  min-height: 100%;
+  background: #f8f9fa;
+}
+
+view,
+text,
+input,
+scroll-view {
+  box-sizing: border-box;
+}

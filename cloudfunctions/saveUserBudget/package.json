@@ -1,0 +1,9 @@
+{
+  "name": "save-user-budget",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "mysql2": "^3.11.5",
+    "wx-server-sdk": "^3.0.1"
+  }
+}

@@ -1,0 +1,156 @@
+.manage-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f8f9fa;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.manage-header,
+.budget-row,
+.tip-row {
+  display: flex;
+  align-items: center;
+}
+
+.manage-header {
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.manage-title {
+  display: block;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.manage-subtitle {
+  display: block;
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 24px;
+}
+
+.header-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+}
+
+.budget-hero,
+.form-panel,
+.tips-panel {
+  margin-top: 28px;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.budget-hero.warning {
+  border-color: #fecaca;
+  background: #fff7f7;
+}
+
+.hero-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hero-label {
+  display: block;
+  color: #64748b;
+  font-size: 24px;
+}
+
+.alert-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: #2563eb;
+  font-size: 22px;
+  background: #dbeafe;
+}
+
+.hero-value {
+  display: block;
+  margin: 14px 0 24px;
+  color: #1e293b;
+  font-size: 58px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.budget-row {
+  justify-content: space-between;
+  margin-top: 16px;
+  color: #94a3b8;
+  font-size: 24px;
+}
+
+.warning-banner {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b91c1c;
+  font-size: 24px;
+  background: #fee2e2;
+}
+
+.form-panel {
+  padding: 8px 22px;
+}
+
+.threshold-note {
+  padding: 0 24px 22px;
+  color: #64748b;
+  font-size: 23px;
+  line-height: 1.45;
+}
+
+.tip-row {
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.tip-row:last-child {
+  border-bottom: 0;
+}
+
+.tip-dot {
+  width: 16px;
+  height: 16px;
+  margin-top: 10px;
+  border-radius: 50%;
+  background: #3b82f6;
+}
+
+.tip-title {
+  display: block;
+  color: #1e293b;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.tip-desc {
+  display: block;
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 24px;
+  line-height: 1.45;
+}
+
+.save-btn {
+  margin-top: 30px;
+}
